@@ -1,0 +1,13 @@
+# Editor and OS artifacts
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+# Cloudflare local tooling (not required by this static website)
+.wrangler/
+.dev.vars
+# Generated previews
+preview_*.png

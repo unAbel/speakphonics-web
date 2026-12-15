@@ -1,4 +1,3 @@
-google.com, pub-8630779272155895, DIRECT, f08c47fec0942fa0
 pubnative.net, 1009458, RESELLER, d641df8625486a7b
 themediagrid.com, B8N9YH, RESELLER, 35d5010d7789b49d
 themediagrid.com, FALINO, RESELLER, 9fac4a4a87c2a44f
