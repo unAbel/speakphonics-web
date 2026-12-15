@@ -1,0 +1,48 @@
+# HESED - sitio web estatico desplegado desde GitHub a Cloudflare
+# No se excluyen index.html, robots.txt, sitemap.xml ni imagenes del sitio.
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+__MACOSX/
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.nfs*
+
+# Editores / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.orig
+
+# Archivos temporales, registros y copias locales
+*.log
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Variables privadas y configuracion local de Cloudflare
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+.wrangler/
+
+# Dependencias locales (si se agregan herramientas Node en el futuro)
+node_modules/
